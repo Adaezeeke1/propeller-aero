@@ -17,7 +17,7 @@
   }
 }
 
-.hero {
+/* .hero {
   position: relative;
 
   .base,
@@ -54,6 +54,13 @@
     transform: perspective(2000px) rotateZ(300deg) rotateX(40deg) rotateY(39deg)
       scale(0.8);
   }
+} */
+
+.propeller-logo {
+  height: 100px;   /* increase size here */
+  width: auto;
+  transform: none;
+  filter: invert(1);
 }
 
 #center {
